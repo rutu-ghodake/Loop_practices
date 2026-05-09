@@ -1,0 +1,19 @@
+//Write a java program to find the sum of all odd numbers between 1 to n
+import java.util.*;
+class Loop8
+{
+   public static void main(String[] args)
+   {
+     Scanner sc=new Scanner(System.in);
+	 System.out.println("Enter nth value");
+	 int n=sc.nextInt();
+	 int i=1,sum=0;
+	 while(i<=n)
+	 {
+	   sum=sum+i;
+	   i+=2;
+	 }
+	 System.out.println("Sum of odd "+n+" natural numbers = "+sum);
+	 
+   }
+}
